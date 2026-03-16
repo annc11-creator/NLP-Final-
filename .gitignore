@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+.vscode/
+node_modules/
+
+web/.git.backup/
+web/node_modules/
+web/.next/
+web/.env
+web/.env.local

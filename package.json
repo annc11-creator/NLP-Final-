@@ -1,0 +1,13 @@
+{
+  "name": "finance-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./web run dev",
+    "build": "npm --prefix ./web run build",
+    "test": "npm --prefix ./web run test"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "tailwindcss": "^4.2.1"
+  }
+}
