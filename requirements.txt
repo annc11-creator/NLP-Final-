@@ -1,0 +1,32 @@
+# Python Requirements for NLP Processing
+# Note: This project primarily uses Node.js/TypeScript
+# Python dependencies are optional for additional NLP tasks
+
+# Core NLP libraries
+nltk==3.8.1
+spacy==3.7.2
+transformers==4.35.2
+
+# Data processing
+pandas==2.1.4
+numpy==1.26.2
+
+# PDF processing (alternative to pdf-parse)
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+
+# Embeddings and similarity
+sentence-transformers==2.2.2
+scikit-learn==1.3.2
+
+# OpenAI Python client (alternative to JS SDK)
+openai==1.3.7
+
+# Development and testing
+pytest==7.4.3
+black==23.12.1
+flake8==6.1.0
+
+# Optional: For advanced analysis
+matplotlib==3.8.2
+seaborn==0.13.0
